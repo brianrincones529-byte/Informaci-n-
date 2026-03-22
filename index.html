@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - KALY Gaming</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #0b0e14;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .form-container {
+            background-color: #16213e;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 25px rgba(0, 210, 255, 0.4);
+            width: 350px;
+            border: 1px solid #0f3460;
+            text-align: center;
+        }
+
+        h2 { color: #00d2ff; margin-bottom: 20px; text-transform: uppercase; }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #1a1a2e;
+            background: #0b0e14;
+            color: #00d2ff;
+            box-sizing: border-box;
+            outline: none;
+        }
+
+        input:focus, textarea:focus {
+            border: 1px solid #00d2ff;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            background-color: #00d2ff;
+            color: #0b0e14;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #e94560;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        p { font-size: 0.8rem; color: #888; margin-top: 15px; }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Canal de KALY 🎮</h2>
+        <p>Envíame tus ideas para clips o dudas técnicas.</p>
+        
+        <form action="https://formspree.io/f/briansjrinconesh@gmail.com" method="POST">
+            <input type="text" name="nombre" placeholder="Tu nombre o @User" required>
+            <input type="email" name="_replyto" placeholder="Tu correo (opcional)">
+            <textarea name="mensaje" rows="4" placeholder="¿Qué clip quieres ver?" required></textarea>
+            
+            <button type="submit">Enviar al Correo</button>
+        </form>
+    </div>
+
+</body>
+</html>
